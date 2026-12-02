@@ -4,10 +4,10 @@
 Summary:	A free Korn Shell implementation and successor to pdksh
 Name:		mksh
 Version:	R59c
-Release:	6
+Release:	7
 License:	MirOS, BSD, ISC
 Group:		Shells
-URL:		https://www.mirbsd.org/mksh.htm
+URL:		http://www.mirbsd.org/mksh.htm
 Source0:	https://www.mirbsd.org/MirOS/dist/mir/mksh/%{name}-%{version}.tgz
 Source1:	https://www.mirbsd.org/TaC-mksh.txt
 Source2:	https://www.mirbsd.org/pics/mksh.svg
